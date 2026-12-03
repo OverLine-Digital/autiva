@@ -1,0 +1,9 @@
+/* Design tokens : couleurs, rayons, ombres */
+:root{
+  --navy:#0b1a30;--navy-2:#13294a;
+  --bg:#eef2f7;--card:#fff;--ink:#0f1b2d;--mute:#5b6b7f;--line:#dde4ee;
+  --acc:#e9b949;--acc-ink:#1a1405;--blue:#2563eb;--ok:#16a34a;--wa:#25d366;
+  --r:14px;--shadow:0 1px 3px rgba(15,27,45,.08),0 6px 18px rgba(15,27,45,.05);
+  color-scheme:light;
+  box-sizing:border-box;
+}

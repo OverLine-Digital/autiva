@@ -1,0 +1,3 @@
+// Vue : simulateur de crédit (estimation indicative)
+export const credit = () => `<section style="max-width:560px;margin:24px auto"><h2>Simulateur de crédit</h2><p class="mt">Estimation indicative à 9 % par an. Le taux réel dépend de votre banque.</p>
+<form class="box" id="cr"><label>Prix du véhicule : <b id="c1"></b></label><input type="range" name="p" min="5" max="80" value="30"><label>Apport : <b id="c2"></b></label><input type="range" name="a" min="0" max="60" value="20"><label>Durée : <b id="c3"></b></label><input type="range" name="n" min="12" max="72" step="12" value="48"><div class="tot" id="c4"></div></form></section>`;

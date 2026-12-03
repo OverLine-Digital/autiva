@@ -1,0 +1,9 @@
+Logos des marques
+=================
+Un fichier PNG par marque, nommé avec le nom de la marque en minuscules, sans accent, avec des tirets :
+toyota.png  mercedes-benz.png  land-rover.png  range-rover.png  citroen.png  rolls-royce.png ...
+
+- Les 54 marques de l'infographie ont déjà leur logo.
+- Pour une nouvelle marque : ajoutez le logo (PNG, fond blanc ou transparent) avec ce nom de fichier, et la marque dans BRAND_DATA (js/data/catalog.js).
+- Tant qu'un fichier est absent, le site affiche une pastille avec l'initiale de la marque (c'est le cas de BYD, Scania et Yamaha).
+- Ces logos sont des marques déposées de leurs constructeurs : vérifiez leurs conditions d'utilisation avant la mise en production.

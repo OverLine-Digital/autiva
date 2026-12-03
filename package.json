@@ -1,0 +1,15 @@
+{
+  "name": "autoline",
+  "version": "1.0.0",
+  "description": "Plateforme de vente et de location de véhicules (Brazzaville)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy",
+    "check": "node scripts/check.mjs",
+    "test:worker": "node tests/worker.test.mjs",
+    "dark": "python3 scripts/gen-dark.py",
+    "demo": "python3 scripts/build-demo.py"
+  }
+}
